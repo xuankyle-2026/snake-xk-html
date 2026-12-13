@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" fill="none">
+  <defs>
+    <linearGradient id="pig" x1="20" y1="13" x2="67" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8865E"/>
+      <stop offset="1" stop-color="#75452F"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 35c-7-8-13-4-10 2 2 4 7 3 8 0-5 5-2 10 2 9" stroke="#482A20" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="m26 40 1 15h8l4-13m16 0 3 13h8l1-17" fill="#916043" stroke="#482A20" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M15 35c0-13 12-22 30-22 13 0 22 5 27 14l10 4c4 2 4 9 0 11l-10 4c-6 8-17 11-31 9-15-2-26-8-26-20Z" fill="url(#pig)" stroke="#482A20" stroke-linejoin="round" stroke-width="3"/>
+  <path d="m42 15-1-9c0-3 3-4 5-2l9 9" fill="#B8865E" stroke="#482A20" stroke-linejoin="round" stroke-width="3"/>
+  <ellipse cx="46" cy="27" rx="2.5" ry="3" fill="#291A14"/>
+  <path d="M81 33c5 1 8 4 8 7s-4 5-9 5" fill="#916043" stroke="#482A20" stroke-linejoin="round" stroke-width="3"/>
+  <ellipse cx="84" cy="38" rx="1.5" ry="2" fill="#482A20"/>
+  <ellipse cx="89" cy="38" rx="1.5" ry="2" fill="#482A20"/>
+  <path d="M25 51h9m23 2h8" stroke="#39231B" stroke-linecap="round" stroke-width="3"/>
+</svg>

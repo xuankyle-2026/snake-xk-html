@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="meat" x1="13" y1="13" x2="46" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C5D878"/>
+      <stop offset="1" stop-color="#718B3D"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="40" y1="39" x2="57" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F0C9"/>
+      <stop offset="1" stop-color="#C9C494"/>
+    </linearGradient>
+  </defs>
+  <path d="M37 37 50 50" stroke="#50652F" stroke-linecap="round" stroke-width="10"/>
+  <path d="M47 47c-3-3-3-8 0-11s8-3 11 0 3 8 0 11c3 3 3 8 0 11s-8 3-11 0-3-8 0-11Z" fill="url(#bone)" stroke="#59623D" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M35 9c-10-4-22 2-26 13-4 10 1 19 9 23 7 4 17 2 24-5 5-5 8-11 8-17 0-7-6-12-15-14Z" fill="url(#meat)" stroke="#445E2C" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M15 20c2-5 6-8 11-9M19 38c4 2 8 2 12 0" stroke="#DDE9A3" stroke-linecap="round" stroke-width="3"/>
+  <path d="m27 19 4 2m-11 8 3 1m13-8 3 2" stroke="#526431" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="35" cy="31" r="2" fill="#43532C"/>
+  <circle cx="14" cy="31" r="1.5" fill="#43532C"/>
+</svg>
